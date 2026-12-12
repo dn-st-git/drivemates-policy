@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriveMates Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff; --text: #1c1f24; --muted: #5b6470; --line: #dde1e7; --card: #f4f6f9; --link: #1a5fd0;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171c; --text: #e8ebf0; --muted: #a0a9b6; --line: #2c323b; --card: #1d2229; --link: #7fb0ff; }
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 18px 64px; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.4em; padding-top: 0.4em; border-top: 1px solid var(--line); }
+  p, li { margin: 0.5em 0; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--link); }
+  .meta { color: var(--muted); margin: 0 0 1.4em; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px 10px; }
+  .summary h2 { border: 0; margin-top: 0.8em; padding: 0; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-size: 0.92em; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>DriveMates Privacy Policy</h1>
+<p class="meta">Effective 5 December 2026 · Made by DsGame · Contact: <a href="mailto:thedsgame2006@gmail.com">thedsgame2006@gmail.com</a></p>
+
+<div class="summary">
+  <h2>The short version</h2>
+  <ul>
+    <li>DriveMates has no accounts, no ads, no analytics and no tracking software.</li>
+    <li>Your drive history, routes, garage and journal photos stay on your phone.</li>
+    <li>Sharing with friends is your choice. What is shared is encrypted on your phone before it is sent, so our server stores it but cannot read it.</li>
+    <li>For maps, search, directions and weather, the app asks a few public services, and they see the coordinates or text involved. They are listed below.</li>
+    <li>You can stop sharing and remove your location from the server at any time with Ghost mode.</li>
+  </ul>
+</div>
+
+<h2>Who we are</h2>
+<p>DriveMates is made by DsGame, an individual developer. In this policy, “we” means DsGame. You can reach us at <a href="mailto:thedsgame2006@gmail.com">thedsgame2006@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li>Your drive history and routes (places, times, speed and distance).</li>
+  <li>Your garage, settings, saved and shared places, and reminders.</li>
+  <li>Photos you add to a drive journal. Each is copied into the app at a reduced size, without its location data.</li>
+  <li>What music is playing, which the app shows and lets you control.</li>
+  <li>If you connect an OBD adapter: fuel use, driving-style and car diagnostic readings, and the adapter you chose.</li>
+  <li>Your private keys. They are stored in the Android Keystore and are never sent anywhere.</li>
+</ul>
+<p>None of this is sent to us. Deleting a drive removes it and its journal photos. Uninstalling the app removes everything on the phone.</p>
+
+<h2>What is shared with your friends</h2>
+<p>If you turn sharing on, the app sends the following to the friends you have paired with, and only to them:</p>
+<ul>
+  <li>Your live location and its accuracy, the time, whether you are driving, and your battery level.</li>
+  <li>Your speed, only if you opt in to sharing it.</li>
+  <li>Your destination and arrival time, only if you opt in, and only while you are navigating.</li>
+  <li>Convoy details, for people already in your convoy.</li>
+  <li>Your profile: your car (type, model and colour), your profile photo, and, if you opt in, simple totals such as number of drives and distance, and an eco-driving score.</li>
+  <li>Places you choose to share, and short messages such as a “pick me up” request.</li>
+</ul>
+<p>Your name is part of the invitation you give a friend when you pair, and you choose to give it to them.</p>
+<p><strong>How it is protected.</strong> Everything above is encrypted on your phone (X25519 key agreement and AES-256-GCM) with keys that only you and that friend hold, before it leaves the phone. Our server, a database run by <a href="https://supabase.com/privacy">Supabase</a>, stores the encrypted data under random identifiers. We cannot read it and have no way to decrypt it.</p>
+<p><strong>How long it is kept.</strong> Live location updates are deleted from the server after 24 hours. Profiles and shared places are deleted after 14 days without an update.</p>
+<p><strong>What our server can see.</strong> Like any server, it and its host see technical details of each request, including your IP address, and when and how often the app connects. A small counter of new connections per network address, used to prevent abuse, is kept for up to 3 hours. We do not use this information for anything else.</p>
+
+<h2>Public services the app contacts</h2>
+<p>These services are not run by us. They receive the information below, plus your IP address, because that is how the internet works. Each handles it under its own policy, and we do not control how long it keeps it.</p>
+<div class="scroll">
+<table>
+  <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+  <tr><td><a href="https://openfreemap.org">OpenFreeMap</a> (tiles.openfreemap.org)</td><td>Requests for the map pieces you are viewing, which show roughly what area you are looking at</td><td>Drawing the map</td></tr>
+  <tr><td><a href="https://www.komoot.com/privacy">Photon by Komoot</a> (photon.komoot.io)</td><td>Places you type into search, and coordinates when finding nearby places such as fuel stations</td><td>Search and nearby places</td></tr>
+  <tr><td>FOSSGIS routing (routing.openstreetmap.de)</td><td>The start and end points of a route</td><td>Directions</td></tr>
+  <tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">Overpass API</a> (overpass-api.de and overpass.private.coffee)</td><td>Coordinates and a search radius</td><td>Finding nearby spots, stops and meeting places</td></tr>
+  <tr><td><a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikipedia and Wikimedia Commons</a></td><td>Coordinates of a place you chose or are exploring</td><td>Place descriptions and photos</td></tr>
+  <tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a> (api.open-meteo.com)</td><td>Coordinates</td><td>The golden-hour weather forecast</td></tr>
+</table>
+</div>
+
+<h2>Permissions and why the app asks for them</h2>
+<p>The app explains each one before Android asks, and you can say no to any of them.</p>
+<div class="scroll">
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Location, including all the time</td><td>Recording your routes and, if you turn sharing on, sharing your live position with friends while the app is closed or the screen is off. A notification stays visible while this runs.</td></tr>
+  <tr><td>Physical activity (motion)</td><td>Noticing that you are in a vehicle, to start a drive. This stays on your phone.</td></tr>
+  <tr><td>Bluetooth and nearby devices</td><td>Noticing when your phone connects to your car, and finding and connecting to an OBD adapter you choose. This stays on your phone.</td></tr>
+  <tr><td>Camera</td><td>Scanning a friend’s QR code when pairing. It is used only while the scanner is open, and images are not saved or sent.</td></tr>
+  <tr><td>Notifications</td><td>Showing the drive and sharing notification and drive alerts.</td></tr>
+  <tr><td>Notification access (optional)</td><td>So the app can see which music app is playing and control it. The app does not read or store your notifications’ text.</td></tr>
+  <tr><td>Start at boot</td><td>Resuming drive detection after your phone restarts.</td></tr>
+</table>
+</div>
+<p>Some versions of the app can also offer an optional “Find photos automatically” setting, which needs access to your photos. It is off unless you turn it on, and the photos are read on your phone and never uploaded.</p>
+
+<h2>Backups</h2>
+<p>You can save an encrypted backup of your account, drive history and journal photos. It is locked with a passphrase you choose, which is never stored or sent anywhere, so we cannot recover it for you. The backup file stays wherever you save it. We never receive it.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li><strong>Location on the server:</strong> turn on Ghost mode. Your latest location is removed straight away, and sharing stops.</li>
+  <li><strong>One friend:</strong> removing a friend stops sharing with them and removes what you sent them.</li>
+  <li><strong>Drives and photos on your phone:</strong> delete them in the app, or uninstall the app.</li>
+  <li><strong>Anything else on the server</strong> expires by itself as described above.</li>
+</ul>
+<p>Because there are no accounts, and what is on the server is encrypted, we cannot look up “your” data ourselves. If you need help or want to ask a question, email <a href="mailto:thedsgame2006@gmail.com">thedsgame2006@gmail.com</a>.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, delete or move your personal data, and to object to how it is used. Almost all of your data is on your own phone, where you control it. For anything we could hold, contact us at the address above and we will respond within a reasonable time.</p>
+
+<h2>Children</h2>
+<p>DriveMates is meant for people who are old enough to drive. It is not directed at children under 13, and we do not knowingly collect their information.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we will update the date at the top and, for material changes, tell you in the app.</p>
+
+<h2>Contact</h2>
+<p>DsGame · <a href="mailto:thedsgame2006@gmail.com">thedsgame2006@gmail.com</a></p>
+
+</main>
+</body>
+</html>
